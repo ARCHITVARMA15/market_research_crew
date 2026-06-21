@@ -1,0 +1,55 @@
+market_research_task:
+  description: >
+    Conduct comprehensive market research for the AI product idea: {product_idea}.
+
+    Your analysis must include market sizing, industry trends, regulatory
+    landscape, technology readiness, and go-to-market implications.
+  expected_output: >
+    A detailed market research report (1500-2000 words) with an executive
+    summary, quantitative market sizing (with sources), trend analysis,
+    regulatory overview, technology assessment, and clear recommendations.
+  agent: market_research_specialist
+
+competitive_intelligence_task:
+  description: >
+    Conduct competitive intelligence for the AI product idea: {product_idea}.
+    Identify direct and indirect competitors, analyze product features,
+    pricing, positioning, and market strategies.
+  expected_output: >
+    A competitive intelligence report (1500-2500 words) including competitor
+    profiles, a comparison matrix, positioning map, and strategic
+    recommendations for differentiation.
+  agent: competitive_intelligence_analyst
+
+customer_insights_task:
+  description: >
+    Research target customers and build personas for the AI product idea:
+    {product_idea}. Include segmentation, pain points, journeys, and
+    willingness-to-pay analysis.
+  expected_output: >
+    A customer insights report (1200-2000 words) with prioritized segments,
+    2-3 detailed personas, key pain points, customer journeys, and
+    acquisition channel recommendations.
+  agent: customer_insights_researcher
+
+product_strategy_task:
+  description: >
+    Create a product strategy for the AI product idea: {product_idea}.
+    Define vision, MVP feature set, differentiation, technical feasibility,
+    and a 6-12 month roadmap.
+  expected_output: >
+    A product strategy document (1500-2500 words) with vision, prioritized
+    MVP features, technical recommendations, and a phased roadmap.
+  agent: product_strategy_advisor
+
+business_analyst_task:
+  description: >
+    Produce a final business analysis and recommendation for the AI product
+    idea: {product_idea}. Synthesize prior research into pricing, financials,
+    go-to-market, resource needs, and risks.
+  expected_output: >
+    A comprehensive business analysis report (2000-3500 words) including an
+    executive summary, pricing strategy with tiered pricing table, 3-year
+    financial projections (assumptions included), go-to-market plan, and a
+    clear Go/No-Go recommendation.
+  agent: business_analyst
